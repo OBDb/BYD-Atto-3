@@ -1,14 +1,14 @@
 command_id: 7E7.7EF.22000B
 test_cases:
 - expected_values:
-    BYD_CHG_TIMES: 486
+    ATTO3_CHG_TIMES: 486
   response: 7EF0562000BE601
 - expected_values:
-    BYD_CHG_TIMES: 487
+    ATTO3_CHG_TIMES: 487
   response: 7EF0562000BE701
 - expected_values:
-    BYD_CHG_TIMES: 488
+    ATTO3_CHG_TIMES: 488
   response: 7EF0562000BE801
 - expected_values:
-    BYD_CHG_TIMES: 493
+    ATTO3_CHG_TIMES: 493
   response: 7EF0562000BED01

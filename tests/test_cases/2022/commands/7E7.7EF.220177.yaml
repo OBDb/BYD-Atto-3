@@ -1,11 +1,11 @@
 command_id: 7E7.7EF.220177
 test_cases:
 - expected_values:
-    BYD_PACK_6_HIGHEST_V_CELL: 2.817
+    ATTO3_PACK2_MAX_V: 2.817
   response: 7EF05620177010B
 - expected_values:
-    BYD_PACK_6_HIGHEST_V_CELL: 3.337
+    ATTO3_PACK2_MAX_V: 3.337
   response: 7EF05620177090D
 - expected_values:
-    BYD_PACK_6_HIGHEST_V_CELL: 3.069
+    ATTO3_PACK2_MAX_V: 3.069
   response: 7EF05620177FD0B
