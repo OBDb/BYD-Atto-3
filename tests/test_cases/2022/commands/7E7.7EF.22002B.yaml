@@ -1,11 +1,11 @@
 command_id: 7E7.7EF.22002B
 test_cases:
 - expected_values:
-    BYD_LOWEST_V_CELL_7E7: 3.33
+    ATTO3_LOWEST_V_CELL_7E7: 3.33
   response: 7EF0562002B020D
 - expected_values:
-    BYD_LOWEST_V_CELL_7E7: 2.786
+    ATTO3_LOWEST_V_CELL_7E7: 2.786
   response: 7EF0562002BE20A
 - expected_values:
-    BYD_LOWEST_V_CELL_7E7: 3.071
+    ATTO3_LOWEST_V_CELL_7E7: 3.071
   response: 7EF0562002BFF0B

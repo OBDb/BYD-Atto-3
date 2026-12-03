@@ -1,26 +1,26 @@
 command_id: 7E7.7EF.220031
 test_cases:
 - expected_values:
-    BYD_HIGHEST_T_CELL_7E7: 19
+    ATTO3_HIGHEST_T_CELL_7E7: 19
   response: 7EF046200313B
 - expected_values:
-    BYD_HIGHEST_T_CELL_7E7: 20
+    ATTO3_HIGHEST_T_CELL_7E7: 20
   response: 7EF046200313C
 - expected_values:
-    BYD_HIGHEST_T_CELL_7E7: 21
+    ATTO3_HIGHEST_T_CELL_7E7: 21
   response: 7EF046200313D
 - expected_values:
-    BYD_HIGHEST_T_CELL_7E7: 22
+    ATTO3_HIGHEST_T_CELL_7E7: 22
   response: 7EF046200313E
 - expected_values:
-    BYD_HIGHEST_T_CELL_7E7: 23
+    ATTO3_HIGHEST_T_CELL_7E7: 23
   response: 7EF046200313F
 - expected_values:
-    BYD_HIGHEST_T_CELL_7E7: 24
+    ATTO3_HIGHEST_T_CELL_7E7: 24
   response: 7EF0462003140
 - expected_values:
-    BYD_HIGHEST_T_CELL_7E7: 25
+    ATTO3_HIGHEST_T_CELL_7E7: 25
   response: 7EF0462003141
 - expected_values:
-    BYD_HIGHEST_T_CELL_7E7: 26
+    ATTO3_HIGHEST_T_CELL_7E7: 26
   response: 7EF0462003142

@@ -1,8 +1,8 @@
 command_id: 7E7.7EF.220194
 test_cases:
 - expected_values:
-    BYD_PACK_14_LOWEST_V: 1
+    ATTO3_PACK6_MIN_V_CELL: 1
   response: 7EF0462019400
 - expected_values:
-    BYD_PACK_14_LOWEST_V: 14
+    ATTO3_PACK6_MIN_V_CELL: 14
   response: 7EF046201940D

@@ -1,11 +1,11 @@
 command_id: 7E7.7EF.22002D
 test_cases:
 - expected_values:
-    BYD_HIGHEST_V_CELL_7E7: 3.329
+    ATTO3_HIGHEST_V_CELL_7E7: 3.329
   response: 7EF0562002D010D
 - expected_values:
-    BYD_HIGHEST_V_CELL_7E7: 2.854
+    ATTO3_HIGHEST_V_CELL_7E7: 2.854
   response: 7EF0562002D260B
 - expected_values:
-    BYD_HIGHEST_V_CELL_7E7: 3.07
+    ATTO3_HIGHEST_V_CELL_7E7: 3.07
   response: 7EF0562002DFE0B

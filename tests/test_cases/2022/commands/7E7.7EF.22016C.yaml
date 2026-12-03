@@ -1,29 +1,29 @@
 command_id: 7E7.7EF.22016C
 test_cases:
 - expected_values:
-    BYD_PACK_4_LOWEST_V_CELL: 1
+    ATTO3_PACK1_MIN_V_CELL: 1
   response: 7EF0462016C00
 - expected_values:
-    BYD_PACK_4_LOWEST_V_CELL: 2
+    ATTO3_PACK1_MIN_V_CELL: 2
   response: 7EF0462016C01
 - expected_values:
-    BYD_PACK_4_LOWEST_V_CELL: 3
+    ATTO3_PACK1_MIN_V_CELL: 3
   response: 7EF0462016C02
 - expected_values:
-    BYD_PACK_4_LOWEST_V_CELL: 4
+    ATTO3_PACK1_MIN_V_CELL: 4
   response: 7EF0462016C03
 - expected_values:
-    BYD_PACK_4_LOWEST_V_CELL: 5
+    ATTO3_PACK1_MIN_V_CELL: 5
   response: 7EF0462016C04
 - expected_values:
-    BYD_PACK_4_LOWEST_V_CELL: 6
+    ATTO3_PACK1_MIN_V_CELL: 6
   response: 7EF0462016C05
 - expected_values:
-    BYD_PACK_4_LOWEST_V_CELL: 7
+    ATTO3_PACK1_MIN_V_CELL: 7
   response: 7EF0462016C06
 - expected_values:
-    BYD_PACK_4_LOWEST_V_CELL: 8
+    ATTO3_PACK1_MIN_V_CELL: 8
   response: 7EF0462016C07
 - expected_values:
-    BYD_PACK_4_LOWEST_V_CELL: 13
+    ATTO3_PACK1_MIN_V_CELL: 13
   response: 7EF0462016C0C
