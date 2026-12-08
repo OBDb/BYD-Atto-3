@@ -2,7 +2,7 @@
   "commands": [
 { "hdr": "762", "cmd": {"22": "000C"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "ATTO3_12V_BAT_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "12V battery voltage"}
+    {"id": "ATTO3_12V_BAT_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "12V battery voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
 { "hdr": "762", "cmd": {"22": "000D"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
@@ -25,7 +25,7 @@
   ]},
 { "hdr": "782", "din": "01", "dbg": true, "cmd": {"22": "FD00"}, "freq": 0.25,
   "signals": [
-    {"id": "ATTO3_VSS_782", "path": "Movement", "fmt": { "len": 16, "max": 4502, "mul": 687, "div": 10000, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "ATTO3_VSS_782", "path": "Movement", "fmt": { "len": 16, "max": 4502, "mul": 687, "div": 10000, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "782", "din": "01", "dbg": true, "cmd": {"22": "FD03"}, "freq": 0.25,
   "signals": [
@@ -38,7 +38,7 @@
   ]},
 { "hdr": "783", "dbg": true, "cmd": {"22": "FD07"}, "freq": 0.25,
   "signals": [
-    {"id": "ATTO3_VSS_783", "path": "Movement", "fmt": { "len": 16, "max": 45055, "mul": 11, "div": 16, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "ATTO3_VSS_783", "path": "Movement", "fmt": { "len": 16, "max": 45055, "mul": 11, "div": 16, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "0006"}, "freq": 1,
   "signals": [
@@ -50,7 +50,7 @@
   ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "000F"}, "freq": 0.25,
   "signals": [
-    {"id": "ATTO3_VSS_7E2", "path": "Movement", "fmt": { "len": 16, "blsb": true, "max": 6553, "div": 10, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "ATTO3_VSS_7E2", "path": "Movement", "fmt": { "len": 16, "blsb": true, "max": 6553, "div": 10, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "0204"}, "freq": 5,
   "signals": [
@@ -82,7 +82,7 @@
   ]},
 { "hdr": "7E7", "rax": "7EF", "cmd": {"22": "0005"}, "freq": 1, "dbgfilter": { "years": [2023, 2024], "from": 2026 },
   "signals": [
-    {"id": "ATTO3_HVBAT_ST_CHG", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "High voltage battery state of charge"}
+    {"id": "ATTO3_HVBAT_ST_CHG", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "High voltage battery state of charge", "suggestedMetric": "stateOfCharge"}
   ]},
 { "hdr": "7E7", "rax": "7EF", "cmd": {"22": "0008"}, "freq": 1, "dbgfilter": { "years": [2023, 2024], "from": 2026 },
   "signals": [
