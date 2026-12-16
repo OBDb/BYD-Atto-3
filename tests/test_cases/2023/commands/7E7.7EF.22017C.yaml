@@ -1,0 +1,5 @@
+command_id: 7E7.7EF.22017C
+test_cases:
+- expected_values:
+    ATTO3_PACK3_MIN_V_CELL: 1
+  response: 7EF0462017C00

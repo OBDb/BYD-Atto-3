@@ -1,0 +1,5 @@
+command_id: 7E7.7EF.220010
+test_cases:
+- expected_values:
+    ATTO3_ACCUMULATED_DCHG: 25149
+  response: 7EF066200103D6200

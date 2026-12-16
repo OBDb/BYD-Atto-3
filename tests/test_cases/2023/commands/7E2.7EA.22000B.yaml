@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.22000B
+test_cases:
+- expected_values:
+    ATTO3_THROTTLE_CTRL: 0
+  response: 7EA0462000B00

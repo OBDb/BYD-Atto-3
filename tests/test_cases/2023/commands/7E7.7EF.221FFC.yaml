@@ -1,0 +1,6 @@
+command_id: 7E7.7EF.221FFC
+test_cases:
+- expected_values:
+    ATTO3_HVBAT_PACK_FACTORY: 142.29
+    ATTO3_HVBAT_PACK_NOMINAL: 53.6
+  response: 7EF07621FFCF0149537

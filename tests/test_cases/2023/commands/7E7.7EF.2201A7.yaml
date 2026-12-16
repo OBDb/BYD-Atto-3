@@ -1,0 +1,8 @@
+command_id: 7E7.7EF.2201A7
+test_cases:
+- expected_values:
+    ATTO3_PACK8_MAX_V: 3.284
+  response: 7EF056201A7D40C
+- expected_values:
+    ATTO3_PACK8_MAX_V: 3.285
+  response: 7EF056201A7D50C

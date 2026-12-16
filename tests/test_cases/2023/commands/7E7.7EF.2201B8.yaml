@@ -1,0 +1,5 @@
+command_id: 7E7.7EF.2201B8
+test_cases:
+- expected_values:
+    ATTO3_PACK10_MIN_T_CELL: 1
+  response: 7EF046201B800

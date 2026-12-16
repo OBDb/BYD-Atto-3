@@ -1,0 +1,5 @@
+command_id: 7E7.7EF.2201AB
+test_cases:
+- expected_values:
+    ATTO3_PACK8_MAX_T: 24
+  response: 7EF046201AB40

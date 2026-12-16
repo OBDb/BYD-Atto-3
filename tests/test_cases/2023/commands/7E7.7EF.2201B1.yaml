@@ -1,0 +1,5 @@
+command_id: 7E7.7EF.2201B1
+test_cases:
+- expected_values:
+    ATTO3_PACK9_MIN_T: 23
+  response: 7EF046201B13F
