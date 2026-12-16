@@ -1,0 +1,8 @@
+command_id: 7E7.7EF.22002C
+test_cases:
+- expected_values:
+    ATTO3_HIGHEST_V_CELL: 73
+  response: 7EF0462002C48
+- expected_values:
+    ATTO3_HIGHEST_V_CELL: 122
+  response: 7EF0462002C79

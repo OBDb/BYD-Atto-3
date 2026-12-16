@@ -1,0 +1,8 @@
+command_id: 7E7.7EF.22019C
+test_cases:
+- expected_values:
+    ATTO3_PACK7_MIN_V_CELL: 3
+  response: 7EF0462019C02
+- expected_values:
+    ATTO3_PACK7_MIN_V_CELL: 5
+  response: 7EF0462019C04

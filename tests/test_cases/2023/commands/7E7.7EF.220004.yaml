@@ -1,0 +1,5 @@
+command_id: 7E7.7EF.220004
+test_cases:
+- expected_values:
+    ATTO3_TIMES_OFF_FULL_POWER: 245
+  response: 7EF05620004F500

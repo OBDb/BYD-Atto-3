@@ -1,0 +1,8 @@
+command_id: 7E3.7EB.22000B
+test_cases:
+- expected_values:
+    ATTO3_MAIN_DRIVE_MOTOR_TQ: 0.4
+  response: 7EB0562000B8C13
+- expected_values:
+    ATTO3_MAIN_DRIVE_MOTOR_TQ: 5.3
+  response: 7EB0562000BBD13

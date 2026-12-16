@@ -1,0 +1,8 @@
+command_id: 7E7.7EF.220175
+test_cases:
+- expected_values:
+    ATTO3_PACK2_MIN_V: 3.281
+  response: 7EF05620175D10C
+- expected_values:
+    ATTO3_PACK2_MIN_V: 3.283
+  response: 7EF05620175D30C

@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.22021B
+test_cases:
+- expected_values:
+    ATTO3_LOW_SIDE_POWER_V: 13.6
+  response: 7EA0562021B8800

@@ -1,0 +1,5 @@
+command_id: 7E3.7EB.22000F
+test_cases:
+- expected_values:
+    ATTO3_MAIN_DRIVE_MOTOR_T: 30
+  response: 7EB0462000F46

@@ -1,0 +1,5 @@
+command_id: 7E7.7EF.220011
+test_cases:
+- expected_values:
+    ATTO3_ACCUMULATED_CHG_ENERGY: 10158
+  response: 7EF05620011AE27

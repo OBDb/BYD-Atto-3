@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.220006
+test_cases:
+- expected_values:
+    ATTO3_VEH_OPERATION_MODE: 6
+  response: 7EA0462000606
