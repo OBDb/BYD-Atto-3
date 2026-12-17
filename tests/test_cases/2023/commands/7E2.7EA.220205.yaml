@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATTO3_DC_CHG_PORT_T_2: 26
   response: 7EA0462020542
+- expected_values:
+    ATTO3_DC_CHG_PORT_T_2: 32
+  response: 7EA0462020548

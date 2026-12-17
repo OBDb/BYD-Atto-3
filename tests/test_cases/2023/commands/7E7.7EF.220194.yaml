@@ -4,5 +4,8 @@ test_cases:
     ATTO3_PACK6_MIN_V_CELL: 2
   response: 7EF0462019401
 - expected_values:
+    ATTO3_PACK6_MIN_V_CELL: 5
+  response: 7EF0462019404
+- expected_values:
     ATTO3_PACK6_MIN_V_CELL: 6
   response: 7EF0462019405

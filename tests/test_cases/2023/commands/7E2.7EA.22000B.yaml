@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     ATTO3_THROTTLE_CTRL: 0
   response: 7EA0462000B00
+- expected_values:
+    ATTO3_THROTTLE_CTRL: 6
+  response: 7EA0462000B06
+- expected_values:
+    ATTO3_THROTTLE_CTRL: 9
+  response: 7EA0462000B09
