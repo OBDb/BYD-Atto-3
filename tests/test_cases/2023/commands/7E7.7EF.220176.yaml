@@ -4,5 +4,11 @@ test_cases:
     ATTO3_PACK2_MAX_V_CELL: 1
   response: 7EF0462017600
 - expected_values:
+    ATTO3_PACK2_MAX_V_CELL: 2
+  response: 7EF0462017601
+- expected_values:
     ATTO3_PACK2_MAX_V_CELL: 5
   response: 7EF0462017604
+- expected_values:
+    ATTO3_PACK2_MAX_V_CELL: 8
+  response: 7EF0462017607

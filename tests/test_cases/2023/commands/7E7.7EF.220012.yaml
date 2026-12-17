@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATTO3_ACCUMULATED_DCHG_ENERGY: 10140
   response: 7EF056200129C27
+- expected_values:
+    ATTO3_ACCUMULATED_DCHG_ENERGY: 10147
+  response: 7EF05620012A327

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATTO3_HIGHEST_T_CELL_7E7: 24
   response: 7EF0462003140
+- expected_values:
+    ATTO3_HIGHEST_T_CELL_7E7: 27
+  response: 7EF0462003143

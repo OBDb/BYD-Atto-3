@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATTO3_PACK10_MIN_T: 23
   response: 7EF046201B93F
+- expected_values:
+    ATTO3_PACK10_MIN_T: 27
+  response: 7EF046201B943

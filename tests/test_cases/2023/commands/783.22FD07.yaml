@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     ATTO3_VSS_783: 81.125
   response: 78B0562FD070076
+- expected_values:
+    ATTO3_VSS_783: 404.25
+  response: 78B0562FD07024C
+- expected_values:
+    ATTO3_VSS_783: 629.0625
+  response: 78B0562FD070393
+- expected_values:
+    ATTO3_VSS_783: 651.75
+  response: 78B0562FD0703B4

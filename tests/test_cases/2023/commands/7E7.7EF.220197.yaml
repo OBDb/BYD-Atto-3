@@ -1,5 +1,14 @@
 command_id: 7E7.7EF.220197
 test_cases:
 - expected_values:
+    ATTO3_PACK6_MAX_V: 3.184
+  response: 7EF05620197700C
+- expected_values:
+    ATTO3_PACK6_MAX_V: 3.214
+  response: 7EF056201978E0C
+- expected_values:
+    ATTO3_PACK6_MAX_V: 3.244
+  response: 7EF05620197AC0C
+- expected_values:
     ATTO3_PACK6_MAX_V: 3.287
   response: 7EF05620197D70C

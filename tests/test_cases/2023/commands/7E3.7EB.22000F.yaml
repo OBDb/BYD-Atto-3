@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     ATTO3_MAIN_DRIVE_MOTOR_T: 30
   response: 7EB0462000F46
+- expected_values:
+    ATTO3_MAIN_DRIVE_MOTOR_T: 46
+  response: 7EB0462000F56
+- expected_values:
+    ATTO3_MAIN_DRIVE_MOTOR_T: 49
+  response: 7EB0462000F59
