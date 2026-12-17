@@ -1,5 +1,11 @@
 command_id: 7E7.7EF.2201A6
 test_cases:
 - expected_values:
+    ATTO3_PACK8_MAX_V_CELL: 8
+  response: 7EF046201A607
+- expected_values:
     ATTO3_PACK8_MAX_V_CELL: 9
   response: 7EF046201A608
+- expected_values:
+    ATTO3_PACK8_MAX_V_CELL: 11
+  response: 7EF046201A60A

@@ -1,6 +1,24 @@
 command_id: 782.22FD03|din=01
 test_cases:
 - expected_values:
+    ATTO3_MASTER_CYL_P: 0
+    ATTO3_STEER_WHL_ANG_782: -8.3
+  response: |-
+    78A100D62FD030000FF
+    78A21AD001A0018FFEA
+- expected_values:
+    ATTO3_MASTER_CYL_P: 0
+    ATTO3_STEER_WHL_ANG_782: -0.3
+  response: |-
+    78A100D62FD030000FF
+    78A21FD0006FFFB0001
+- expected_values:
+    ATTO3_MASTER_CYL_P: 3.06
+    ATTO3_STEER_WHL_ANG_782: -3
+  response: |-
+    78A100D62FD030002FF
+    78A21E2000B00050012
+- expected_values:
     ATTO3_MASTER_CYL_P: 1262.25
     ATTO3_STEER_WHL_ANG_782: 0.2
   response: |-

@@ -1,5 +1,14 @@
 command_id: 7E7.7EF.22000A
 test_cases:
 - expected_values:
+    ATTO3_MAX_ALLOWED_CHG: 182
+  response: 7EF0562000A1C07
+- expected_values:
     ATTO3_MAX_ALLOWED_CHG: 183.4
   response: 7EF0562000A2A07
+- expected_values:
+    ATTO3_MAX_ALLOWED_CHG: 172.5
+  response: 7EF0562000ABD06
+- expected_values:
+    ATTO3_MAX_ALLOWED_CHG: 175.4
+  response: 7EF0562000ADA06

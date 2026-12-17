@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     ATTO3_VSS_7E2: 7.5
   response: 7EA0562000F4B00
+- expected_values:
+    ATTO3_VSS_7E2: 58.7
+  response: 7EA0562000F4B02
+- expected_values:
+    ATTO3_VSS_7E2: 64.8
+  response: 7EA0562000F8802
+- expected_values:
+    ATTO3_VSS_7E2: 39.9
+  response: 7EA0562000F8F01

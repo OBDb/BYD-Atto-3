@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATTO3_PACK7_MAX_T: 23
   response: 7EF046201A33F
+- expected_values:
+    ATTO3_PACK7_MAX_T: 26
+  response: 7EF046201A342
