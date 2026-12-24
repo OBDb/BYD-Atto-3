@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ATTO3_BAT_PACK_AVG_T: 27
   response: 7EF0462003243
+- expected_values:
+    ATTO3_BAT_PACK_AVG_T: 42
+  response: 7EF0462003252

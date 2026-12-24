@@ -1,6 +1,9 @@
 command_id: 7E7.7EF.220012
 test_cases:
 - expected_values:
+    ATTO3_ACCUMULATED_DCHG_ENERGY: 4362
+  response: 7EF056200120A11
+- expected_values:
     ATTO3_ACCUMULATED_DCHG_ENERGY: 10140
   response: 7EF056200129C27
 - expected_values:

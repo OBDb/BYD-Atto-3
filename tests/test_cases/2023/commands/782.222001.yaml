@@ -1,6 +1,14 @@
 command_id: '782.222001'
 test_cases:
 - expected_values:
+    ATTO3_FL_WHL_SPD: 0
+    ATTO3_FR_WHL_SPD: 0
+    ATTO3_RL_WHL_SPD: 0
+    ATTO3_RR_WHL_SPD: 0
+  response: |-
+    78A100B622001000000
+    78A210000000000AAAA
+- expected_values:
     ATTO3_FL_WHL_SPD: 7.76592
     ATTO3_FR_WHL_SPD: 7.90338
     ATTO3_RL_WHL_SPD: 7.76592

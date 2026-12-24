@@ -7,6 +7,9 @@ test_cases:
     ATTO3_MAIN_DRIVE_MOTOR_TQ: -2.8
   response: 7EB0562000B6C13
 - expected_values:
+    ATTO3_MAIN_DRIVE_MOTOR_TQ: 0
+  response: 7EB0562000B8813
+- expected_values:
     ATTO3_MAIN_DRIVE_MOTOR_TQ: 0.4
   response: 7EB0562000B8C13
 - expected_values:

@@ -4,6 +4,9 @@ test_cases:
     ATTO3_BAT_TOT_CURRENT: 14.4
   response: 7EF056200091814
 - expected_values:
+    ATTO3_BAT_TOT_CURRENT: -130.9
+  response: 7EF056200096B0E
+- expected_values:
     ATTO3_BAT_TOT_CURRENT: 2.2
   response: 7EF056200099E13
 - expected_values:

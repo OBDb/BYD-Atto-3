@@ -10,5 +10,8 @@ test_cases:
     ATTO3_PACK6_MAX_V: 3.244
   response: 7EF05620197AC0C
 - expected_values:
+    ATTO3_PACK6_MAX_V: 3.505
+  response: 7EF05620197B10D
+- expected_values:
     ATTO3_PACK6_MAX_V: 3.287
   response: 7EF05620197D70C

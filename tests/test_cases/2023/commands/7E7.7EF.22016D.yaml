@@ -4,6 +4,9 @@ test_cases:
     ATTO3_PACK1_MIN_V: 3.191
   response: 7EF0562016D770C
 - expected_values:
+    ATTO3_PACK1_MIN_V: 3.501
+  response: 7EF0562016DAD0D
+- expected_values:
     ATTO3_PACK1_MIN_V: 3.257
   response: 7EF0562016DB90C
 - expected_values:
