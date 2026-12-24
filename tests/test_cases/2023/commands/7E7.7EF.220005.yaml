@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATTO3_HVBAT_ST_CHG: 54
   response: 7EF0462000536
+- expected_values:
+    ATTO3_HVBAT_ST_CHG: 78
+  response: 7EF046200054E
