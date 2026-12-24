@@ -7,6 +7,9 @@ test_cases:
     ATTO3_PACK7_MIN_V: 3.138
   response: 7EF0562019D420C
 - expected_values:
+    ATTO3_PACK7_MIN_V: 3.503
+  response: 7EF0562019DAF0D
+- expected_values:
     ATTO3_PACK7_MIN_V: 3.257
   response: 7EF0562019DB90C
 - expected_values:

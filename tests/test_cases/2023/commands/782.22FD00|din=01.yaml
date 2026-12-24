@@ -1,6 +1,9 @@
 command_id: 782.22FD00|din=01
 test_cases:
 - expected_values:
+    ATTO3_VSS_782: 0
+  response: 78A0562FD000000
+- expected_values:
     ATTO3_VSS_782: 4.809
   response: 78A0562FD000046
 - expected_values:

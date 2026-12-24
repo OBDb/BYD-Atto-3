@@ -4,6 +4,9 @@ test_cases:
     ATTO3_HIGHEST_V_CELL_7E7: 3.38
   response: 7EF0562002D340D
 - expected_values:
+    ATTO3_HIGHEST_V_CELL_7E7: 3.508
+  response: 7EF0562002DB40D
+- expected_values:
     ATTO3_HIGHEST_V_CELL_7E7: 3.263
   response: 7EF0562002DBF0C
 - expected_values:

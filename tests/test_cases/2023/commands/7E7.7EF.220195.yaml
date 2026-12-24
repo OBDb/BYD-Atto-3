@@ -1,6 +1,9 @@
 command_id: 7E7.7EF.220195
 test_cases:
 - expected_values:
+    ATTO3_PACK6_MIN_V: 3.501
+  response: 7EF05620195AD0D
+- expected_values:
     ATTO3_PACK6_MIN_V: 3.259
   response: 7EF05620195BB0C
 - expected_values:

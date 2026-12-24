@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     ATTO3_ACCUMULATED_CHG: 25201
   response: 7EF0662000F716200
+- expected_values:
+    ATTO3_ACCUMULATED_CHG: 10917
+  response: 7EF0662000FA52A00
+- expected_values:
+    ATTO3_ACCUMULATED_CHG: 10919
+  response: 7EF0662000FA72A00

@@ -1,6 +1,9 @@
 command_id: 783.22FD07
 test_cases:
 - expected_values:
+    ATTO3_VSS_783: 0
+  response: 78B0562FD070000
+- expected_values:
     ATTO3_VSS_783: 45.375
   response: 78B0562FD070042
 - expected_values:

@@ -4,6 +4,9 @@ test_cases:
     ATTO3_STEER_WHL_ANG: -14.7
   response: 78B05620003FF6D
 - expected_values:
+    ATTO3_STEER_WHL_ANG: -11.7
+  response: 78B05620003FF8B
+- expected_values:
     ATTO3_STEER_WHL_ANG: -8.4
   response: 78B05620003FFAC
 - expected_values:

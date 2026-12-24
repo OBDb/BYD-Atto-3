@@ -4,6 +4,9 @@ test_cases:
     ATTO3_PACK1_MAX_V: 3.25
   response: 7EF0562016FB20C
 - expected_values:
+    ATTO3_PACK1_MAX_V: 3.506
+  response: 7EF0562016FB20D
+- expected_values:
     ATTO3_PACK1_MAX_V: 3.257
   response: 7EF0562016FB90C
 - expected_values:

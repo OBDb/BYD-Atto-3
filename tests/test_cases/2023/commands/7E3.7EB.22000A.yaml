@@ -10,6 +10,9 @@ test_cases:
     ATTO3_MAIN_DRIVE_MOTOR_RPM: 4347
   response: 7EB0562000A4B57
 - expected_values:
+    ATTO3_MAIN_DRIVE_MOTOR_RPM: 0
+  response: 7EB0562000A5046
+- expected_values:
     ATTO3_MAIN_DRIVE_MOTOR_RPM: 3086
   response: 7EB0562000A5E52
 - expected_values:

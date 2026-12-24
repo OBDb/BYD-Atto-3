@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     ATTO3_LOWEST_V_CELL: 52
   response: 7EF0462002A33
+- expected_values:
+    ATTO3_LOWEST_V_CELL: 95
+  response: 7EF0462002A5E
