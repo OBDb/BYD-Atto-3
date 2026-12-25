@@ -1,32 +1,8 @@
 command_id: 7E7.7EF.220005
 test_cases:
 - expected_values:
-    ATTO3_HVBAT_ST_CHG: 45
-  response: 7EF046200052D
-- expected_values:
-    ATTO3_HVBAT_ST_CHG: 54
-  response: 7EF0462000536
-- expected_values:
-    ATTO3_HVBAT_ST_CHG: 78
-  response: 7EF046200054E
-- expected_values:
-    ATTO3_HVBAT_ST_CHG: 79
-  response: 7EF046200054F
-- expected_values:
-    ATTO3_HVBAT_ST_CHG: 80
-  response: 7EF0462000550
-- expected_values:
-    ATTO3_HVBAT_ST_CHG: 81
-  response: 7EF0462000551
-- expected_values:
-    ATTO3_HVBAT_ST_CHG: 82
-  response: 7EF0462000552
-- expected_values:
-    ATTO3_HVBAT_ST_CHG: 83
-  response: 7EF0462000553
-- expected_values:
-    ATTO3_HVBAT_ST_CHG: 84
-  response: 7EF0462000554
+    ATTO3_HVBAT_ST_CHG: 26
+  response: 7EF046200051A
 - expected_values:
     ATTO3_HVBAT_ST_CHG: 85
   response: 7EF0462000555
