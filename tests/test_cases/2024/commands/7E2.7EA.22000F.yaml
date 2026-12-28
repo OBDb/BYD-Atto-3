@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.22000F
+test_cases:
+- expected_values:
+    ATTO3_VSS_7E2: 0
+  response: 7EA0562000F0000

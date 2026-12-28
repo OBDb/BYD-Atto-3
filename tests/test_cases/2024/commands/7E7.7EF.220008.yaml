@@ -1,0 +1,5 @@
+command_id: 7E7.7EF.220008
+test_cases:
+- expected_values:
+    ATTO3_BAT_TOT_V: 414
+  response: 7EF056200089E01

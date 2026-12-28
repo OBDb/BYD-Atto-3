@@ -1,0 +1,6 @@
+command_id: 7E7.7EF.221FFE
+test_cases:
+- expected_values:
+    ATTO3_HVBAT_PACK_FACTORY_CAP: 150
+    ATTO3_HVBAT_PACK_FACTORY_ST_CHG: 67
+  response: 7EF07621FFE2C1A983A

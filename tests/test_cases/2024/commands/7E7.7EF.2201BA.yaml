@@ -1,0 +1,5 @@
+command_id: 7E7.7EF.2201BA
+test_cases:
+- expected_values:
+    ATTO3_PACK10_MAX_T_CELL: 1
+  response: 7EF046201BA00
