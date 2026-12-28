@@ -1,0 +1,11 @@
+command_id: 7E7.7EF.2201A4
+test_cases:
+- expected_values:
+    ATTO3_PACK8_MIN_V_CELL: 7
+  response: 7EF046201A406
+- expected_values:
+    ATTO3_PACK8_MIN_V_CELL: 9
+  response: 7EF046201A408
+- expected_values:
+    ATTO3_PACK8_MIN_V_CELL: 12
+  response: 7EF046201A40B

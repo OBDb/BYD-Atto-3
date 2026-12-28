@@ -1,0 +1,8 @@
+command_id: 7E7.7EF.220009
+test_cases:
+- expected_values:
+    ATTO3_BAT_TOT_CURRENT: 0.6
+  response: 7EF056200098E13
+- expected_values:
+    ATTO3_BAT_TOT_CURRENT: 0.7
+  response: 7EF056200098F13
